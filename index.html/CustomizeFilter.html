@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Woodloom Studio Customize Filter Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../style.css/CustomizeFilter.css">
+</head>
+
+<body>
+    <div class="container-fluid bg-dark">
+        <div class="container text-white d-flex justify-content-between align-item-center py-1">
+            <small class="fs-6">"Summer Sale is live": Get 100% off on hundred of products</small>
+            <small class="d-inline-flex align-items-center gap-2 text-secondary border-line text-white">
+                <span><i class="bi bi-telephone-fill"></i> +91 9876543218</span>
+                <div class="divider"></div>
+                <a href="TrackOrder.html" class="text-decoration-none text-white">
+                    <i class="bi bi-truck fs-6"></i> Track Order
+                </a>
+                <div class="divider"></div>
+                <a href="HelpCenter.html" class="text-decoration-none text-white">
+                    <i class="bi bi-info-circle"></i> Help Center
+                </a>
+            </small>
+        </div>
+    </div>
+
+    <div class="container-fluid mb-0"
+        style="background: radial-gradient(circle at center, rgb(173, 156, 129) 30%,  #966650e5 100%);">
+        <nav class="navbar py-1">
+            <div class="container d-flex align-items-center justify-content-between">
+                <!-- Brand -->
+                <a class="navbar-brand fw-bold d-flex align-items-center gradient-text" href="#">
+                    <img src="../Images/Home Logo.webp" class="rounded-circle me-2" alt="Logo" width="70" height="70">
+                    Woodloom Studios
+                </a>
+                <!-- Search Box -->
+                <form class="search-box" role="search">
+                    <i class="bi bi-search"></i>
+                    <input type="text" class="form-control" placeholder="Search Products, Colors and More">
+                </form>
+
+                <!-- Icons -->
+                <div class="icon-group d-flex align-items-center">
+                    <i class="bi bi-shop fs-3 text-white fw-bold"></i>
+                    <i class="bi bi-heart fs-3 text-white fw-bold"></i>
+                    <!-- Cart icon with anchor tag -->
+                    <a href="Cart.html" class="text-white text-decoration-none">
+                        <i class="bi bi-cart3 fs-3 fw-bold"></i>
+                    </a>
+
+                    <!-- Person icon with anchor tag -->
+                    <a href="Profile.html" class="text-white text-decoration-none">
+                        <i class="bi bi-person-circle fs-3 fw-bold"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <div class="container-fluid mt-0 p-0"
+        style="background: radial-gradient(circle at center, rgb(173, 156, 129) 30%,  #966650e5 100%);">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container justify-content-center">
+                <ul class="navbar-nav fs-5 d-flex flex-row gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white fw-bold" aria-current="page" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="Categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="Customize.html">Customize</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="Contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="AboutUs.html">About Us</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="container mt-3">
+        <p class="fw-bold fs-5">
+            <a href="InformationDetails.html" class="text-decoration-none text-dark">Back &lt; Customize Filter</a>
+        </p>
+    </div>
+
+    <div class="container mt-1 mb-2">
+        <div class="d-flex flex-column align-items-center">
+            <h5 class="fw-bold">Customize Filter</h5>
+        </div>
+    </div>
+
+    <div class="container my-4 mt-0">
+        <div class="row px-5 py-5 gap-3">
+            <!-- Sidebar Filter -->
+            <div class="col-md-4 px-1">
+                <div class="border rounded p-4 border-2 border-dark">
+                    <h5 class="fw-bold mb-3 text-center">Customize Filter</h5>
+                    <div class="position-relative mb-4">
+                        <input type="text" class="form-control rounded-4 ps-5 shadow-sm" placeholder="Search...">
+                        <i class="bi bi-search position-absolute top-50 start-0 translate-middle-y ms-3 text-muted"></i>
+                    </div>
+
+                    <h5 class="fw-bold mb-2">Type of Furniture</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="gender1">
+                        <label class="form-check-label fw-semibold" style="color: #FF7318;" for="gender1">Wooden
+                            Sofas</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="gender2">
+                        <label class="form-check-label fw-semibold" for="gender2">Fabric Sofas</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="gender2">
+                        <label class="form-check-label fw-semibold" for="gender2">Sofa Cum Bed</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="gender2">
+                        <label class="form-check-label fw-semibold" for="gender2">3 + 1 + 1 Sofa sets</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="gender2">
+                        <label class="form-check-label fw-semibold" for="gender2">3 Seater Sofas</label>
+                    </div>
+                    <small class="text-decoration-underline fw-semibold mb-2" style="color: #FF7318;">Show More</small>
+
+                    <h5 class="fw-bold mt-3 mb-3">Wood Type</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group1">
+                        <label class="form-check-label fw-semibold" for="age group1">Pine Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group2">
+                        <label class="form-check-label fw-semibold" for="age group2">Akasa Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group3">
+                        <label class="form-check-label fw-semibold" for="age group3">Ash Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group4">
+                        <label class="form-check-label fw-semibold" for="age group4">Maple Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group4">
+                        <label class="form-check-label fw-semibold" for="age group4">Bamboo Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group4">
+                        <label class="form-check-label fw-semibold" for="age group4">Oak Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group4">
+                        <label class="form-check-label fw-semibold" for="age group4">Balsa Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group4">
+                        <label class="form-check-label fw-semibold" for="age group4">Cherry Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group4">
+                        <label class="form-check-label fw-semibold" for="age group4">Red Wood</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="age group4">
+                        <label class="form-check-label fw-semibold" for="age group4">Elm Wood</label>
+                    </div>
+                    <h5 class="fw-bold mt-1 mb-3 mt-3">Unique Type</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand1">
+                        <label class="form-check-label fw-semibold" for="brand1">Modular Design</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">Multifunctional Furniture</label>
+                    </div>
+                    <small class="text-decoration-underline fw-semibold" style="color: #FF7318;">Show More</small>
+
+                    <h5 class="fw-bold mt-1 mb-3">Finish Options</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand1">
+                        <label class="form-check-label fw-semibold" for="brand1">Clear Finish</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">Stained Finish</label>
+                    </div>
+                    <small class="text-decoration-underline fw-semibold" style="color: #FF7318;">Show More</small>
+
+                    <h5 class="fw-bold mt-3 mb-2">Fabric Options</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand1">
+                        <label class="form-check-label fw-semibold" for="brand1">Cotton</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">Linen</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">Polyester</label>
+                    </div>
+                    <small class="text-decoration-underline fw-semibold" style="color: #FF7318;">Show More</small>
+
+                    <h5 class="fw-bold mt-3 mb-2">Color</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand1">
+                        <label class="form-check-label fw-semibold" for="brand1">Navy Blue</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">Emerald Blue</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">Mustard Yellow</label>
+                    </div>
+                    <small class="text-decoration-underline fw-semibold" style="color: #FF7318;">Show More</small>
+
+                    <h5 class="fw-bold mt-3 mb-3">Shape</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">L-Shape</label>
+                    </div>
+                    <div class="form-check mb-4">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">U-Shape</label>
+                    </div>
+                    <small class="text-decoration-underline fw-semibold" style="color: #FF7318;">Show More</small>
+
+                    <h5 class="fw-bold mt-3 mb-3">Price Range</h5>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand1">
+                        <label class="form-check-label fw-semibold" for="brand1">Under &#8377; 9,999</label>
+                    </div>
+                    <div class="form-check mb-2">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">&#8377; 10,000 - &#8377; 20,000</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input fs-5" style="border: 2px solid #FF7318;" type="checkbox"
+                            id="brand2">
+                        <label class="form-check-label fw-semibold" for="brand2">&#8377; 30,000 - &#8377; 40,000</label>
+                    </div>
+                    <small class="text-decoration-underline fw-semibold mb-4" style="color: #FF7318;">Show More</small>
+                    <div class="container d-flex justify-content-center align-item-center text-center mb-5">
+                        <a href="#" style="text-decoration: none;">
+                            <button type="button" class="btn text-white fw-bold p-1 fs-5 mt-4"
+                                style="width: 190px; border-top-left-radius: 15px; border-bottom-right-radius: 15px; background-color: #FF7318; box-shadow: 0 4px 6px -2px rgba(0, 0, 0, 0.5);">
+                                Apply
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <h5 class="fw-bold">Sofa Set</h5>
+                <div class="row mt-2">
+                    <div class="col text-center">
+                        <img src="../Images/Solid Wood1.webp" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            style="height: 175px;" alt="Sofa Set Image">
+
+                        <div class="form-check d-flex align-items-center justify-content-center mt-3 gap-2">
+                            <input class="form-check-input fs-5 mb-2" style="border: 2px solid #FF7318;" type="checkbox"
+                                id="brand1">
+                            <label class="form-check-label fw-semibold" for="brand1">
+                                Wooden Sofa
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <img src="../Images/Selling 4.webp" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            alt="Sofa Set Image">
+                        <div class="form-check d-flex align-items-center justify-content-center mt-3 gap-2">
+                            <input class="form-check-input fs-5 mb-2" style="border: 2px solid #FF7318;" type="checkbox"
+                                id="brand1">
+                            <label class="form-check-label fw-semibold" for="brand1">
+                                Fabric Sofa
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <img src="../Images/Pair Image 2.webp" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            alt="Sofa Set Image">
+                        <div class="form-check d-flex align-items-center justify-content-center mt-3 gap-2">
+                            <input class="form-check-input fs-5 mb-2" style="border: 2px solid #FF7318;" type="checkbox"
+                                id="brand1">
+                            <label class="form-check-label fw-semibold" for="brand1">
+                                3+1+1 Sofa
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <img src="../Images/Pair image1.webp" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            alt="Sofa Set Image">
+                        <div class="form-check d-flex align-items-center justify-content-center mt-3 gap-2">
+                            <input class="form-check-input fs-5 mb-2" style="border: 2px solid #FF7318;" type="checkbox"
+                                id="brand1">
+                            <label class="form-check-label fw-semibold" for="brand1">
+                                3Seater Sofa
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <div class="col-md-3 text-center">
+                        <img src="../Images/Orange color Sofa.webp"
+                            class="img-fluid rounded-3 shadow-sm d-block mx-auto" style="height: 175px;"
+                            alt="Sofa Set Image">
+
+                        <div class="form-check d-flex align-items-center justify-content-center mt-3 gap-2">
+                            <input class="form-check-input fs-5 mb-2" style="border: 2px solid #FF7318;" type="checkbox"
+                                id="brand1">
+                            <label class="form-check-label fw-semibold" for="brand1">
+                                2Seater Sofa
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <img src="../Images/Product card 2.png" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            alt="Sofa Set Image">
+                        <div class="form-check d-flex align-items-center justify-content-center mt-3 gap-2">
+                            <input class="form-check-input fs-5 mb-2" style="border: 2px solid #FF7318;" type="checkbox"
+                                id="brand1">
+                            <label class="form-check-label fw-semibold" for="brand1">
+                                1Seater Sofa
+                            </label>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <img src="../Images/More Information image.webp"
+                            class="img-fluid rounded-3 shadow-sm d-block mx-auto" alt="Sofa Set Image">
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <h5 class="fw-bold mb-3">Wood Type</h5>
+                    <div class="col-md-3 text-center">
+                        <img src="../Images/Pine Wood Image.jpg" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            alt="Sofa Set Image" style="height: 175px;">
+                        <p class="mt-3 fw-semibold">Pine Wood</p>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <h5 class="fw-bold mb-2">Unique Type</h5>
+                    <div class="col-md-3 text-center">
+                        <img src="../Images/Unique Type image.jpg" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            alt="Sofa Set Image" style="height: 175px;">
+                        <p class="mt-3 fw-semibold">Modular Design</p>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <h5 class="fw-bold mb-3">Finish Options</h5>
+                    <div class="col-md-3 text-center">
+                        <img src="../Images/Stained Finish wood.jpg"
+                            class="img-fluid rounded-3 shadow-sm d-block mx-auto" alt="Sofa Set Image"
+                            style="height: 170px;">
+                        <p class="mt-3 fw-semibold">Modular Design</p>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <h5 class="fw-bold mb-3">Color</h5>
+                    <div class="col-md-3 text-center">
+                        <img src="../Images/Navy Blue Image.png"
+                            class="img-fluid rounded-3 shadow-sm d-block mx-auto rounded-circle" alt="Sofa Set Image"
+                            style="height: 170px;">
+                        <p class="mt-3 fw-semibold">Navy Blue</p>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <h5 class="fw-bold mb-3">L-Shape</h5>
+                    <div class="col-md-3 text-center">
+                        <img src="../Images/product card 4.jpg" class="img-fluid rounded-3 shadow-sm d-block mx-auto"
+                            alt="Sofa Set Image" style="height: 160px;">
+                        <p class="mt-3 fw-semibold">L-Shape Sofa</p>
+                    </div>
+                </div>
+                <div class="form-floating" style="width: 700px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                    <textarea class="form-control border-dark" placeholder="Leave a comment here" id="floatingTextarea2"
+                        style="height: 200px"></textarea>
+                    <label for="floatingTextarea2" class="text-dark">Comments</label>
+                </div>
+                <div class="d-flex align-item-center justify-content-center mt-4 flex-column text-center">
+                    <h5 class="fw-bold">Read to Start Your Project</h5>
+                    <a href="#" style="text-decoration: none;">
+                        <button type="button" class="btn text-white fw-bold p-2 fs-5 mt-4"
+                            style="width: 190px; border-top-left-radius: 15px; border-bottom-right-radius: 15px; background-color: #FF7318; box-shadow: 0 4px 6px -2px rgba(0, 0, 0, 0.5);">
+                            Order Now
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid mt-5" style="background: black;">
+        <div class="container">
+            <footer class="py-4">
+                <!-- Top Section -->
+                <div class="row text-white">
+                    <div class="col-md-3 mt-4 text-center">
+                        <figure class="d-flex flex-column align-items-center justify-content-center mb-4">
+                            <img src="../Images/Home Logo.webp" class="rounded-circle" alt="BuildMaddi" width="100"
+                                height="100">
+                            <figcaption class="text-white fs-4 fw-bold mt-4 gradient-text">Woodloom Studios</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-md-3 mt-4">
+                        <h4 class="fw-bold mb-4">Our Company</h4>
+                        <p><a href="Categories.html" class="text-decoration-none text-white">Categories</a></p>
+                        <p><a href="Customize.html" class="text-decoration-none text-white">Customize</a></p>
+                        <p><a href="AboutUs.html" class="text-decoration-none text-white">About Us</a></p>
+                    </div>
+
+                    <div class="col-md-3 mt-4">
+                        <h4 class="fw-bold mb-4">Policy</h4>
+                        <p>Privacy Policy</p>
+                        <p>Shipping Policy</p>
+                        <p>Terms & Conditions</p>
+                        <p><a href="Contact.html" class="text-decoration-none text-white">Contact Us</a></p>
+                    </div>
+
+                    <div class="col-md-3 mt-4">
+                        <h4 class="fw-bold mb-3">Contact Info</h4>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-geo-alt fs-5 me-2" style="color: #FF7318;"></i>
+                            <p class="mb-0">Woodloom Studio FURNITURE PRIVATE LIMITEDAjmer road, jaipur, Rajasthan,
+                                302026</p>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-telephone-fill fs-5 me-2" style="color: #FF7318;"></i>
+                            <p class="mb-0">+91 9876543234</p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-envelope-fill fs-5 me-2" style="color: #FF7318;"></i>
+                            <p class="mb-0">woodloom@email.com</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <div class="container mt-1 p-2"
+            style="background-color: #FF7318; border-top-right-radius: 15px; border-top-left-radius: 15px;">
+            <footer>
+                <div class="container">
+                    <!-- Bottom Section -->
+                    <div class="row text-white align-items-center">
+                        <div
+                            class="col-md-6 d-flex align-items-start justify-content-center flex-column mb-3 mb-md-0 start-1 fw-bold mt-1">
+                            Woodloom Studios@
+                        </div>
+                        <!-- Social Media -->
+                        <div
+                            class="col-md-6 d-flex flex-column flex-md-row align-items-center justify-content-center justify-content-md-end">
+                            <h5 class="fw-bold mb-2 mb-md-0 me-md-3">Follow Us</h5>
+                            <div class="d-flex gap-3">
+                                <div class="social-icon"><i class="bi bi-facebook"></i></div>
+                                <div class="social-icon"><i class="bi bi-instagram"></i></div>
+                                <div class="social-icon"><i class="bi bi-twitter-x"></i></div>
+                                <div class="social-icon"><i class="bi bi-youtube"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.border-line .divider {
+    width: 1px;
+    height: 16px;
+    background-color: #fff;
+    /* white divider line */
+    margin: 0 10px;
+}
+
+.search-box {
+    position: relative;
+    width: 50%;
+}
+
+.search-box input {
+    width: 90%;
+    padding: 8px 40px 8px 40px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box .bi-search {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 18px;
+}
+
+.icon-group i {
+    margin: 0 30px;
+    cursor: pointer;
+    color: #fff;
+    transition: color 0.2s;
+    font-size: 1.5rem;
+}
+
+.icon-group i:hover {
+    color: #FF7318 !important;
+}
+
+.navbar .nav-link {
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #FF7318 !important;
+    /* Bright blue */
+}
+
+.gradient-text {
+    background: linear-gradient(to right, #fff, #e0c112, #FF7318);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.contact:hover {
+    background: #FF7318 !important;
+    color: white;
+}
+
+.custom-gap {
+  display: flex;
+  gap: 2.5rem; /* Adjust gap between columns here */
+  justify-content: center;
+}
+
+/* Social icon styles */
+.social-icon {
+    width: 34px;
+    height: 34px;
+    border: 2px solid #fff;
+    border-radius: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: black;
+    color: #fff;
+    transform: scale(1.1);
+}

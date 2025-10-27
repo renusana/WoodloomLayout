@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Woodloom Studio Add To Cart Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../style.css/Cart.css">
+</head>
+
+<body>
+    <div class="container-fluid bg-dark">
+        <div class="container text-white d-flex justify-content-between align-item-center py-1">
+            <small class="fs-6">"Summer Sale is live": Get 100% off on hundred of products</small>
+            <small class="d-inline-flex align-items-center gap-2 text-secondary border-line text-white">
+                <span><i class="bi bi-telephone-fill"></i> +91 9876543218</span>
+                <div class="divider"></div>
+                <a href="TrackOrder.html" class="text-decoration-none text-white">
+                    <i class="bi bi-truck fs-6"></i> Track Order
+                </a>
+                <div class="divider"></div>
+                <a href="HelpCenter.html" class="text-decoration-none text-white">
+                    <i class="bi bi-info-circle"></i> Help Center
+                </a>
+            </small>
+        </div>
+    </div>
+
+    <div class="container-fluid mb-0"
+        style="background: radial-gradient(circle at center, rgb(173, 156, 129) 30%,  #966650e5 100%);">
+        <nav class="navbar py-1">
+            <div class="container d-flex align-items-center justify-content-between">
+                <!-- Brand -->
+                <a class="navbar-brand fw-bold d-flex align-items-center gradient-text" href="#">
+                    <img src="../Images/Home Logo.webp" class="rounded-circle me-2" alt="Logo" width="70" height="70">
+                    Woodloom Studios
+                </a>
+                <!-- Search Box -->
+                <form class="search-box" role="search">
+                    <i class="bi bi-search"></i>
+                    <input type="text" class="form-control" placeholder="Search Products, Colors and More">
+                </form>
+
+                <!-- Icons -->
+                <div class="icon-group d-flex align-items-center">
+                    <i class="bi bi-shop fs-3 text-white fw-bold"></i>
+                    <i class="bi bi-heart fs-3 text-white fw-bold"></i>
+                    <!-- Cart icon with anchor tag -->
+                    <a href="Cart.html" class="text-white text-decoration-none">
+                        <i class="bi bi-cart3 fs-3 fw-bold"></i>
+                    </a>
+
+                    <!-- Person icon with anchor tag -->
+                    <a href="Profile.html" class="text-white text-decoration-none">
+                        <i class="bi bi-person-circle fs-3 fw-bold"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <div class="container-fluid mt-0 p-0"
+        style="background: radial-gradient(circle at center, rgb(173, 156, 129) 30%,  #966650e5 100%);">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container justify-content-center">
+                <ul class="navbar-nav fs-5 d-flex flex-row gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white fw-bold" aria-current="page" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="Categories.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="Customize.html">Customize</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="Contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="AboutUs.html">About Us</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="container mt-3">
+        <p class="fw-bold fs-5">
+            <a href="Home.html" class="text-decoration-none text-dark">Home &lt; Add To Cart</a>
+        </p>
+    </div>
+
+    <div class="container text-center">
+        <h5 class="fw-bold text-center mt-2 mb-5">ADD TO CART</h5>
+        <div class="row border text-white px-3 py-4" style="background: #FF7318; border-radius: 20px;">
+            <div class="col">
+                <h4 class="fw-bold">Materials</h4>
+            </div>
+            <div class="col">
+                <h4 class="fw-bold">Price</h4>
+            </div>
+            <div class="col">
+                <h4 class="fw-bold">Quantity</h4>
+            </div>
+            <div class="col">
+                <h4 class="fw-bold">Cancel</h4>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-2 border" style="border-radius: 20px;">
+        <!-- Row 1 -->
+        <div class="row border-bottom border-dark text-dark p-2 align-items-center">
+            <!-- Column 1: Image + Text -->
+            <div class="col d-flex align-items-center">
+                <img src="../Images/SofaSet.webp" class="img-fluid me-3 object-fit-fill" alt="Cart Image" width="100"
+                    style="border-radius: 20px;">
+                <div>
+                    <h5 class="fw-bold mb-1">Freshlyn Wooden</h5>
+                    <p class="mb-0 fw-semibold">Sofa Set 3+2+1 Seater</p>
+                </div>
+            </div>
+            <!-- Column 2 -->
+            <div class="col d-flex justify-content-center">
+                <h5 class="fw-bold">&#8377; 61,873</h5>
+            </div>
+            <!-- Column 3 -->
+            <div class="col d-flex justify-content-center">
+                <input type="number" class="form-control text-center border-dark fw-bold"
+                    style="background: lightgray; width: 100px;" value="1" min="1">
+            </div>
+            <!-- Column 4 -->
+            <div class="col d-flex flex-column align-items-center">
+                <i class="bi bi-trash text-secondary fs-3"></i>
+                <h5 class="fw-bold mb-0">Delete</h5>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="row border-bottom border-dark text-dark p-2 align-items-center">
+            <div class="col d-flex align-items-center">
+                <img src="../Images/Selling 5.jpg" class="img-fluid me-3 object-fit-fill" alt="Cart Image" width="100"
+                    style="border-radius: 20px;">
+                <div>
+                    <h5 class="fw-bold mb-1">Crispin Wooden Sofa</h5>
+                    <p class="mb-0 fw-semibold">3+1+1 Seater</p>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                <h5 class="fw-bold">&#8377; 61,873</h5>
+            </div>
+            <div class="col d-flex justify-content-center">
+                <input type="number" class="form-control text-center border-dark fw-bold"
+                    style="background: lightgray; width: 100px;" value="1" min="1">
+            </div>
+            <div class="col d-flex flex-column align-items-center">
+                <i class="bi bi-trash text-secondary fs-3"></i>
+                <h5 class="fw-bold mb-0">Delete</h5>
+            </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="row text-dark p-3 align-items-center">
+            <div class="col d-flex align-items-center">
+                <img src="../Images/luxury-furniture.jpg" class="img-fluid me-3 object-fit-fill" alt="Cart Image"
+                    width="100" style="border-radius: 20px;">
+                <div>
+                    <h5 class="fw-bold mb-1">HomeBregg Wooden</h5>
+                    <p class="mb-0">Sofa Set 3+1+1</p>
+                </div>
+            </div>
+            <div class="col d-flex justify-content-center">
+                <h5 class="fw-bold">&#8377; 61,873</h5>
+            </div>
+            <div class="col d-flex justify-content-center">
+                <input type="number" class="form-control text-center border-dark fw-bold"
+                    style="background: lightgray; width: 100px;" value="1" min="1">
+            </div>
+            <div class="col d-flex flex-column align-items-center">
+                <i class="bi bi-trash text-secondary fs-3"></i>
+                <h5 class="fw-bold mb-0">Delete</h5>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4 border-top border-dark fs-4">
+        <div class="row mb-2 border-bottom border-dark mt-4">
+            <div class="col">
+                <p class="fw-bold">Coupon Code</p>
+            </div>
+            <div class="col-md-2 text-end fw-bold mb-3">
+                <div class="d-flex flex-column">
+                    <div class="btn-group" role="group"
+                        style="border: 1px solid #FF7318; border-radius: 20px; overflow: hidden;">
+                        <button type="button" class="btn btn-light text-secondary fw-semibold" style="flex: 1;">
+                            <small>Enter Code</small>
+                        </button>
+                        <button type="button" class="btn text-white fw-semibold fs-5"
+                            style="background-color: #FF7318; border: 1px solid #FF7318;  flex: 1;">
+                            Apply
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mb-2 border-bottom border-dark mt-3">
+            <div class="col text-start">
+                <p class="fw-bold">Coupon Discount</p>
+                <p class="fw-bold">Taxes</p>
+                <p class="fw-bold">Delivery Charges</p>
+            </div>
+            <div class="col text-end fw-bold">
+                <p>5%</p>
+                <p>&#8377; 4,472</p>
+                <p>&#8377; 2000</p>
+            </div>
+        </div>
+        <div class="row mb-4 mt-4">
+            <div class="col fw-bold">
+                <p>Total</p>
+            </div>
+            <div class="col text-end">
+                <p class="fw-bold">&#8377; 1,85,619</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-center align-item-center">
+        <a href="#" style="text-decoration: none;">
+            <button type="button" class="btn text-white fw-bold p-2 fs-5 mt-4"
+                style="width: 400px; border-top-right-radius: 15px; border-bottom-left-radius: 15px; background-color: #FF7318;">
+                Buy Now
+            </button>
+        </a>
+    </div>
+
+
+
+    <div class="container-fluid mt-5" style="background: black;">
+        <div class="container">
+            <footer class="py-4">
+                <!-- Top Section -->
+                <div class="row text-white">
+                    <div class="col-md-3 mt-4 text-center">
+                        <figure class="d-flex flex-column align-items-center justify-content-center mb-4">
+                            <img src="../Images/Home Logo.webp" class="rounded-circle" alt="BuildMaddi" width="100"
+                                height="100">
+                            <figcaption class="text-white fs-4 fw-bold mt-4 gradient-text">Woodloom Studios</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="col-md-3 mt-4">
+                        <h4 class="fw-bold mb-4">Our Company</h4>
+                        <p><a href="Categories.html" class="text-decoration-none text-white">Categories</a></p>
+                        <p><a href="Customize.html" class="text-decoration-none text-white">Customize</a></p>
+                        <p><a href="AboutUs.html" class="text-decoration-none text-white">About Us</a></p>
+                    </div>
+
+                    <div class="col-md-3 mt-4">
+                        <h4 class="fw-bold mb-4">Policy</h4>
+                        <p>Privacy Policy</p>
+                        <p>Shipping Policy</p>
+                        <p>Terms & Conditions</p>
+                        <p><a href="Contact.html" class="text-decoration-none text-white">Contact Us</a></p>
+                    </div>
+
+                    <div class="col-md-3 mt-4">
+                        <h4 class="fw-bold mb-3">Contact Info</h4>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-geo-alt fs-5 me-2" style="color: #FF7318;"></i>
+                            <p class="mb-0">Woodloom Studio FURNITURE PRIVATE LIMITEDAjmer road, jaipur, Rajasthan,
+                                302026</p>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-telephone-fill fs-5 me-2" style="color: #FF7318;"></i>
+                            <p class="mb-0">+91 9876543234</p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-envelope-fill fs-5 me-2" style="color: #FF7318;"></i>
+                            <p class="mb-0">woodloom@email.com</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <div class="container mt-1 p-2"
+            style="background-color: #FF7318; border-top-right-radius: 15px; border-top-left-radius: 15px;">
+            <footer>
+                <div class="container">
+                    <!-- Bottom Section -->
+                    <div class="row text-white align-items-center">
+                        <div
+                            class="col-md-6 d-flex align-items-start justify-content-center flex-column mb-3 mb-md-0 start-1 fw-bold mt-1">
+                            Woodloom Studios@
+                        </div>
+                        <!-- Social Media -->
+                        <div
+                            class="col-md-6 d-flex flex-column flex-md-row align-items-center justify-content-center justify-content-md-end">
+                            <h5 class="fw-bold mb-2 mb-md-0 me-md-3">Follow Us</h5>
+                            <div class="d-flex gap-3">
+                                <div class="social-icon"><i class="bi bi-facebook"></i></div>
+                                <div class="social-icon"><i class="bi bi-instagram"></i></div>
+                                <div class="social-icon"><i class="bi bi-twitter-x"></i></div>
+                                <div class="social-icon"><i class="bi bi-youtube"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
